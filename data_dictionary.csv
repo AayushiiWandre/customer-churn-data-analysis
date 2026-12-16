@@ -1,0 +1,12 @@
+Column Name,Description
+CustomerID,Unique identification number of each customer
+Gender,Gender of the customer
+Age,Age of the customer
+TenureMonths,Number of months the customer has stayed
+SubscriptionType,Type of subscription selected by the customer
+MonthlyCharges,Monthly amount charged to the customer
+TotalCharges,Total amount charged to the customer
+ContractType,Type of contract selected
+SupportTickets,Number of support tickets raised
+PaymentMethod,Payment method used by the customer
+Churn,Indicates whether the customer has left the service
