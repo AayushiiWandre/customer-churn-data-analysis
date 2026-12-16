@@ -60,6 +60,7 @@ The analysis provides initial insights into customer characteristics and churn b
 ## Author
 
 Aayushii Wandre
+
 B.Tech AI/ML Student
 
 Completed as part of the Edvyro Data Analytics Virtual Internship.
